@@ -1,7 +1,3 @@
-# Builds the site and publishes it to GitHub Pages on every push to this branch.
-# One-time setup on GitHub:
-#   Settings → Pages → Source: "GitHub Actions"
-#   Settings → Environments → github-pages → Deployment branches: allow "new-portfolio-webpage"
 name: Deploy to GitHub Pages
 
 on:
