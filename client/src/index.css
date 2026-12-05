@@ -26,21 +26,13 @@
 
   --card-border: 220 8% 92%;
 
-  --sidebar: 220 6% 94%;
 
-  --sidebar-foreground: 220 15% 8%;
 
-  --sidebar-border: 220 8% 90%;
 
-  --sidebar-primary: 220 90% 56%;
 
-  --sidebar-primary-foreground: 220 10% 98%;
 
-  --sidebar-accent: 220 8% 88%;
 
-  --sidebar-accent-foreground: 220 15% 8%;
 
-  --sidebar-ring: 220 90% 56%;
 
   --popover: 220 6% 92%;
 
@@ -70,11 +62,6 @@
 
   --input: 220 8% 82%;
   --ring: 220 90% 56%;
-  --chart-1: 220 90% 56%;
-  --chart-2: 142 76% 36%;
-  --chart-3: 262 83% 58%;
-  --chart-4: 32 95% 44%;
-  --chart-5: 346 77% 49%;
 
   --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-serif: Georgia, serif;
@@ -94,12 +81,8 @@
   /* Automatically computed borders - intensity can be controlled by the user by the --opaque-button-border-intensity setting */
 
   /* Fallback for older browsers */
-  --sidebar-primary-border: hsl(var(--sidebar-primary));
-  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
   /* Fallback for older browsers */
-  --sidebar-accent-border: hsl(var(--sidebar-accent));
-  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
   /* Fallback for older browsers */
   --primary-border: hsl(var(--primary));
@@ -144,21 +127,13 @@
 
   --card-border: 220 15% 20%;
 
-  --sidebar: 220 16% 12%;
 
-  --sidebar-foreground: 220 10% 95%;
 
-  --sidebar-border: 220 15% 22%;
 
-  --sidebar-primary: 220 90% 56%;
 
-  --sidebar-primary-foreground: 220 20% 8%;
 
-  --sidebar-accent: 220 14% 24%;
 
-  --sidebar-accent-foreground: 220 10% 95%;
 
-  --sidebar-ring: 220 90% 56%;
 
   --popover: 220 16% 14%;
 
@@ -188,11 +163,6 @@
 
   --input: 220 15% 28%;
   --ring: 220 90% 56%;
-  --chart-1: 220 90% 66%;
-  --chart-2: 142 76% 46%;
-  --chart-3: 262 83% 68%;
-  --chart-4: 32 95% 54%;
-  --chart-5: 346 77% 59%;
 
   --shadow-2xs: 0px 1px 2px 0px hsl(220 20% 0% / 0.3);
   --shadow-xs: 0px 1px 3px 0px hsl(220 20% 0% / 0.4);

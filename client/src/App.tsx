@@ -1,7 +1,3 @@
-import { queryClient } from "./lib/queryClient";
-import { QueryClientProvider } from "@tanstack/react-query";
-import { Toaster } from "@/components/ui/toaster";
-import { TooltipProvider } from "@/components/ui/tooltip";
 import Navbar from "@/components/Navbar";
 import About from "@/components/About";
 import Skills from "@/components/Skills";
@@ -11,7 +7,7 @@ import Publications from "@/components/Publications";
 import Projects from "@/components/Projects";
 import Contact from "@/components/Contact";
 
-function Portfolio() {
+function App() {
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
@@ -40,15 +36,5 @@ function Portfolio() {
   );
 }
 
-function App() {
-  return (
-    <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <Toaster />
-        <Portfolio />
-      </TooltipProvider>
-    </QueryClientProvider>
-  );
-}
 
 export default App;

@@ -15,15 +15,6 @@ const Education = () => {
     },
   ];
 
-  const certifications = [
-    {
-      name: "AWS Certified Developer",
-      issuer: "Amazon Web Services",
-      year: "2023",
-    },
-    { name: "React Professional Certificate", issuer: "Meta", year: "2022" },
-    { name: "Google Cloud Professional", issuer: "Google", year: "2021" },
-  ];
 
   return (
     <section id="education" className="py-20 bg-card">
@@ -34,26 +25,18 @@ const Education = () => {
             data-testid="education-title"
           >
             Education
-            {/* Education & Certifications */}
           </h2>
           <p
             className="text-lg text-muted-foreground max-w-2xl mx-auto"
             data-testid="education-description"
           >
             My academic background
-            {/* My academic background and professional certifications */}
           </p>
         </div>
 
         <div className="max-w-4xl mx-auto space-y-12">
           {/* Education */}
           <div>
-            {/* <h3
-              className="text-2xl font-bold mb-8 text-center"
-              data-testid="formal-education-title"
-            >
-              Formal Education
-            </h3> */}
             <div className="grid grid-cols-1 gap-8">
               {education.map((edu, index) => (
                 <div
@@ -130,52 +113,6 @@ const Education = () => {
               ))}
             </div>
           </div>
-
-          {/* Certifications */}
-          {/* <div>
-            <h3
-              className="text-2xl font-bold mb-8 text-center"
-              data-testid="certifications-title"
-            >
-              Professional Certifications
-            </h3>
-            <div className="grid md:grid-cols-3 gap-6">
-              {certifications.map((cert, index) => (
-                <div
-                  key={index}
-                  className="bg-background border border-border rounded-xl p-6 text-center hover-elevate"
-                >
-                  <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <svg
-                      className="w-8 h-8 text-primary"
-                      fill="currentColor"
-                      viewBox="0 0 20 20"
-                    >
-                      <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                  </div>
-                  <h4
-                    className="font-bold mb-2"
-                    data-testid={`cert-name-${index}`}
-                  >
-                    {cert.name}
-                  </h4>
-                  <p
-                    className="text-sm text-muted-foreground mb-1"
-                    data-testid={`cert-issuer-${index}`}
-                  >
-                    {cert.issuer}
-                  </p>
-                  <p
-                    className="text-sm text-primary font-medium"
-                    data-testid={`cert-year-${index}`}
-                  >
-                    {cert.year}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div> */}
         </div>
       </div>
     </section>

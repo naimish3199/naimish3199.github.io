@@ -23,8 +23,6 @@ const ThemeToggle = () => {
     
     // Save preference
     localStorage.setItem('theme', newIsDark ? 'dark' : 'light');
-    
-    console.log(`Theme switched to ${newIsDark ? 'dark' : 'light'} mode`);
   };
 
   return (

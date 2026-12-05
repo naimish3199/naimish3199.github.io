@@ -17,15 +17,6 @@ const About = () => {
                   className="w-64 h-64 md:w-80 md:h-80 rounded-2xl object-cover shadow-xl"
                   data-testid="profile-image"
                 />
-                {/* <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-primary rounded-2xl flex items-center justify-center">
-                  <svg
-                    className="w-12 h-12 text-primary-foreground"
-                    fill="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path d="M12 2L13.09 8.26L20 9L13.09 9.74L12 16L10.91 9.74L4 9L10.91 8.26L12 2Z" />
-                  </svg>
-                </div> */}
               </div>
             </div>
           </AnimatedSection>
