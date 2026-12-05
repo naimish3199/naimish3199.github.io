@@ -30,7 +30,7 @@ export const about = {
     { label: "Education", value: "BS-MS, IISER Bhopal" },
   ],
   outro:
-    "Alongside industry work I keep doing research: my MS thesis on classifying crowd-based software requirements with unsupervised learning became papers at QUATIC 2024 and in the Journal of Systems and Software (2026).",
+    "Outside work, I keep up with what's new in AI, from new models and agent frameworks to evaluation methods, and try out the ideas that look promising. I'm open to collaborations and new opportunities, so feel free to get in touch.",
 };
 
 export interface Project {
