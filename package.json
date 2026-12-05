@@ -1,32 +1,21 @@
 {
-  "homepage": "https://naimish3199.github.io/",
-  "name": "naimish-portfolio",
-  "version": "1.0.0",
+  "name": "naimish-portfolio-chat",
   "private": true,
+  "version": "1.0.0",
   "type": "module",
-  "license": "MIT",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview --port 3000",
-    "check": "tsc",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist/public --branch gh-pages"
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "lucide-react": "^0.453.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@types/node": "20.16.11",
     "@types/react": "^18.3.11",
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.2",
-    "autoprefixer": "^10.4.20",
-    "gh-pages": "^6.3.0",
-    "postcss": "^8.4.47",
-    "tailwindcss": "^3.4.17",
     "typescript": "5.6.3",
     "vite": "^5.4.19"
   }

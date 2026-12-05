@@ -1,135 +1,84 @@
-# naimish3199.github.io
+# Naimish Sharma · Portfolio (chat style)
 
-Personal portfolio website, built with **React + TypeScript + Vite + Tailwind CSS** and deployed to **GitHub Pages** at <https://naimish3199.github.io/>.
+**Live:** https://naimish3199.github.io
 
-It is a fully static single-page site with no backend.
+A personal portfolio you browse like an AI assistant's chat history. Each section (About, Projects, Publications, Experience, Skills, Education, Contact) is a chat in the sidebar. Visitors can also type a question into the ask box, and it's matched by keywords to the right section.
 
----
+Built with **React 18 + TypeScript + Vite** and plain CSS. There's no router or UI library, so the build is small (about 54 KB of JS and 3 KB of CSS, gzipped).
 
-## Tech stack
+## Run locally
 
-| Layer      | Tools |
-|------------|-------|
-| UI         | React 18, TypeScript, Tailwind CSS 3, lucide-react icons |
-| Build      | Vite 5 |
-| Deployment | `gh-pages` → `gh-pages` branch |
+Requires Node.js 18 or newer.
 
----
+```bash
+npm install
+npm run dev        # http://localhost:3000
+```
+
+Other commands:
+
+| Command           | What it does |
+|-------------------|--------------|
+| `npm run dev`     | Dev server with hot reload |
+| `npm run build`   | Type-check, then build static files into `dist/` |
+| `npm run preview` | Serve the built `dist/` on http://localhost:3000 |
 
 ## Directory structure
 
 ```
 naimish3199.github.io/
-├── attached_assets/            # Static assets imported via the "@assets" alias
-│   └── generated_images/
-│       └── Naimish_Photo.png   # Profile photo used in the About section
-│
-├── client/                     # Vite root
-│   ├── index.html              # HTML entry point (meta tags, fonts)
-│   └── src/
-│       ├── main.tsx            # React bootstrap (mounts <App /> into #root)
-│       ├── App.tsx             # Page layout: puts all sections together in order
-│       ├── index.css           # Tailwind layers + theme CSS variables (light/dark)
-│       └── components/         # One file per page section
-│           ├── Navbar.tsx
-│           ├── About.tsx
-│           ├── Skills.tsx
-│           ├── Experience.tsx
-│           ├── Education.tsx
-│           ├── Publications.tsx
-│           ├── Projects.tsx
-│           ├── Contact.tsx
-│           ├── ThemeToggle.tsx       # Light / dark mode switch
-│           └── AnimatedSection.tsx   # Scroll-reveal wrapper
-│
-├── tailwind.config.ts          # Tailwind theme (colours map to CSS variables in index.css)
-├── postcss.config.js
-├── tsconfig.json               # TS config, includes path aliases
-├── vite.config.ts              # Vite config (root = client/, output = dist/public, port 3000)
+├── .github/workflows/
+│   └── deploy.yml             # Builds and deploys to GitHub Pages on push
+├── index.html                 # HTML shell: title, meta tags, font, theme pre-load
+├── public/
+│   ├── naimish.png            # Profile photo (avatar + favicon)
+│   ├── resume.pdf             # ← add your resume here (not included yet)
+│   ├── robots.txt             # Lets search engines crawl the site
+│   └── sitemap.xml            # Page list for search engines
+├── src/
+│   ├── main.tsx               # React entry point
+│   ├── App.tsx                # Layout: sidebar, header, thread, ask box; handles typed questions
+│   ├── styles.css             # All styles (light/dark via CSS light-dark())
+│   ├── data/
+│   │   └── profile.ts         # ★ ALL CONTENT: profile, projects, papers, jobs, skills, education
+│   ├── sections/
+│   │   ├── meta.ts            # Section titles, opening questions, short answers, keyword matching
+│   │   └── Bodies.tsx         # The answer shown for each section
+│   ├── components/
+│   │   ├── Sidebar.tsx        # Left panel: shortcuts, "Sections" list, profile footer
+│   │   ├── Hello.tsx          # "New chat" welcome screen with suggestion chips
+│   │   ├── Composer.tsx       # Ask box + status line (open to roles, resume, location)
+│   │   ├── Chat.tsx           # Shared pieces: answer block, tool-activity row, tags, copy button
+│   │   └── Icons.tsx          # Inline SVG icons
+│   └── lib/
+│       └── router.ts          # Tiny hash router (#about, #projects, …)
+├── vite.config.ts
+├── tsconfig.json
 └── package.json
 ```
 
-### Path aliases
+## Editing content
 
-Defined in `vite.config.ts` and `tsconfig.json`:
+- **Text, projects, papers, jobs, skills:** edit `src/data/profile.ts`. The layout updates automatically.
+- **Section titles, opening questions, ask-box matching:** edit `src/sections/meta.ts`. Each section has a `match` regex. A typed question goes to the first section whose regex matches.
+- **Resume:** save your PDF as `public/resume.pdf`. The resume links in the status line, Experience and Contact all point to it.
+- **Photo:** replace `public/naimish.png`.
 
-| Alias       | Resolves to          |
-|-------------|----------------------|
-| `@/*`       | `client/src/*`       |
-| `@assets/*` | `attached_assets/*`  |
+## Deployment
 
-### Where to edit content
+The site is hosted on **GitHub Pages** at https://naimish3199.github.io and deploys automatically.
 
-Each section's text and data (jobs, projects, skills, publications and so on) is written directly in its component under `client/src/components/`. For example, to add a project, edit `Projects.tsx`. To reorder or remove sections, edit `App.tsx`.
+- Every push to the `new-portfolio-webpage` branch runs `.github/workflows/deploy.yml`, which installs, builds and publishes `dist/`. Progress is under the repo's **Actions** tab.
+- One-time GitHub settings:
+  - **Settings → Pages → Source:** GitHub Actions
+  - **Settings → Environments → github-pages → Deployment branches:** allow `new-portfolio-webpage`
+- To deploy from `main` instead, change `branches:` in the workflow file.
+- Navigation uses URL hashes (`/#projects`), so there's no server-side routing to configure. `vite.config.ts` sets `base: "./"`, so the build also works under a sub-path.
+- The previous site is kept in the `old-site-v1` tag.
 
----
+## SEO
 
-## Running locally
-
-### Prerequisites
-
-- **Node.js 20.11 or newer.** `vite.config.ts` uses `import.meta.dirname`, which older versions don't support.
-- npm (comes with Node)
-
-### 1. Install dependencies
-
-```bash
-npm install
-```
-
-### 2. Start the development server
-
-```bash
-npm run dev
-```
-
-This starts the Vite dev server with hot module reload. Open:
-
-```
-http://localhost:3000
-```
-
-To use a different port:
-
-```bash
-npm run dev -- --port 5000
-```
-
-No database, server or `.env` file is needed.
-
-### 3. Type-check (optional)
-
-```bash
-npm run check
-```
-
----
-
-## Building and previewing production
-
-```bash
-npm run build     # Builds the static site into dist/public
-npm run preview   # Serves the built site on http://localhost:3000
-```
-
----
-
-## Deploying to GitHub Pages
-
-```bash
-npm run deploy
-```
-
-This runs `predeploy` (`npm run build`) first, then publishes `dist/public` to the `gh-pages` branch using the `gh-pages` package. In the repository's GitHub Pages settings, the source must be the `gh-pages` branch.
-
----
-
-## npm scripts
-
-| Script            | What it does |
-|-------------------|--------------|
-| `npm run dev`     | Start the Vite dev server with hot reload |
-| `npm run build`   | Production build into `dist/public` |
-| `npm run preview` | Serve the production build locally |
-| `npm run check`   | TypeScript type-check (`tsc`) |
-| `npm run deploy`  | Build, then publish `dist/public` to the `gh-pages` branch |
+- `index.html` contains the page title, description, keywords, canonical URL, social-preview tags (Open Graph/Twitter, with the profile photo as the preview image) and `Person` structured data (JSON-LD) with role, employer, university and profile links.
+- `public/robots.txt` and `public/sitemap.xml` point search engines at the site.
+- Each section page has a visually hidden `<h1>`, and the browser tab title changes per section.
+- After the first deploy, add the site in [Google Search Console](https://search.google.com/search-console) and submit `https://naimish3199.github.io/sitemap.xml`.

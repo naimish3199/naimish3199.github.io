@@ -1,26 +1,15 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import path from "path";
 
 export default defineConfig({
-  base: "", // Empty string for username.github.io repository
+  // Relative asset paths: the build works at a domain root or under a sub-path.
+  base: "./",
   plugins: [react()],
-  resolve: {
-    alias: {
-      "@": path.resolve(import.meta.dirname, "client", "src"),
-      "@assets": path.resolve(import.meta.dirname, "attached_assets"),
-    },
-  },
-  root: path.resolve(import.meta.dirname, "client"),
-  build: {
-    outDir: path.resolve(import.meta.dirname, "dist/public"),
-    emptyOutDir: true,
-  },
   server: {
     port: 3000,
-    fs: {
-      strict: true,
-      deny: ["**/.*"],
-    },
+    // The project lives in a OneDrive folder, where file-change events can be missed.
+    // Polling makes the dev server reliably pick up edits.
+    watch: { usePolling: true, interval: 300 },
   },
+  preview: { port: 3000 },
 });
