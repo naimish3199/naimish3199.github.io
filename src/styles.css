@@ -66,6 +66,8 @@ code{background:var(--code);padding:1px 6px;border-radius:5px;font:14px/1.5 ui-m
 .card .meta{color:var(--mute);font-size:14px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:13px;background:var(--code);padding:2px 9px;border-radius:999px}
+.tags .ico{display:inline-flex;align-items:center;gap:5px}
+.tags .ico svg{flex:none;color:var(--mute)}
 .links{display:flex;gap:16px;font-size:14px;margin-top:auto}
 .pubs{list-style:none;margin:4px 0 14px;padding:0;border-top:1px solid var(--line)}
 .pubs li{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:4px 14px}

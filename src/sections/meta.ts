@@ -59,7 +59,7 @@ export const SECTIONS: SectionMeta[] = [
     id: "contact",
     title: "Get in touch",
     question: "How can I reach you?",
-    gist: "Email is best: naimish.s2017@gmail.com. I'm also on LinkedIn and GitHub.",
+    gist: "Email (naimish.s2017@gmail.com) and LinkedIn are the best ways to reach me. I'm also on GitHub.",
     match: /contact|email|mail|hire|reach|call|linkedin|availab|talk|resume|\bcv\b/,
   },
   {

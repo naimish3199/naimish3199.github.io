@@ -165,7 +165,7 @@ const Experience = () => (
                   </li>
                 ))}
               </ul>
-              <Tags items={r.tags} />
+              <Tags items={r.tags} icons />
             </div>
           </li>
         ))}
@@ -196,7 +196,7 @@ const Skills = () => (
           <div key={s.area} style={{ display: "contents" }}>
             <dt>{s.area}</dt>
             <dd>
-              <Tags items={s.items} />
+              <Tags items={s.items} icons />
             </dd>
           </div>
         ))}
@@ -269,7 +269,7 @@ const strip = (url: string) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/
 const Contact = () => (
   <>
     <Blk i={0}>
-      <p>Email is the best way to reach me. I'm open to new AI Engineer and ML roles.</p>
+      <p>Email and LinkedIn are the best ways to reach me. I'm open to new AI Engineer and ML roles.</p>
     </Blk>
     <Blk i={1}>
       <div className="ct">

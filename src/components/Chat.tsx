@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { ChevronIcon } from "./Icons";
+import { TAG_ICONS } from "./TagIcons";
 
 /** A block in the answer; fades in with a staggered delay. */
 export const Blk = ({ i, children }: { i: number; children: ReactNode }) => (
@@ -18,11 +19,17 @@ export const Tool = ({ summary, open, children }: { summary: string; open?: bool
   </details>
 );
 
-export const Tags = ({ items }: { items: string[] }) => (
+export const Tags = ({ items, icons = false }: { items: string[]; icons?: boolean }) => (
   <div className="tags">
-    {items.map((t) => (
-      <span key={t}>{t}</span>
-    ))}
+    {items.map((t) => {
+      const icon = icons ? TAG_ICONS[t] : undefined;
+      return (
+        <span key={t} className={icon ? "ico" : undefined}>
+          {typeof icon === "string" ? <img src={`./icons/${icon}`} alt="" width={14} height={14} /> : icon}
+          {t}
+        </span>
+      );
+    })}
   </div>
 );
 

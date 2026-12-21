@@ -162,13 +162,17 @@ export const experience: Role[] = [
     ],
     "points": [
       {
-        "text": "GenAI role focused on building LLM-based applications, RAG and NLP solutions for enterprise clients."
+        "label": "Clinical Study Start-up Platform",
+        "text": "Working on a multi-agent LLM pipeline that turns 300-page clinical protocols into schema-validated JSON, focusing on structured-data extraction from PDFs and checks that verify each fact against its cited source before it passes between agents."
       }
     ],
     "tags": [
-      "LLMs",
-      "RAG",
-      "NLP"
+      "Agentic AI",
+      "Document AI",
+      "Information Extraction",
+      "Structured Outputs (JSON Schema, Pydantic)",
+      "LLM Evaluation",
+      "REST APIs"
     ]
   },
   {
@@ -207,17 +211,14 @@ export const experience: Role[] = [
       }
     ],
     "tags": [
+      "Agentic AI",
       "LangGraph",
       "Gemini",
-      "FastAPI",
-      "Docker",
-      "Milvus",
-      "Hybrid Search",
-      "Context Engineering",
-      "OCR",
       "Llama",
+      "Context Engineering",
+      "Hybrid Search",
       "Fine-tuning",
-      "RAG",
+      "PII Redaction / De-identification",
       "LLM-as-Judge"
     ]
   },
@@ -244,7 +245,9 @@ export const experience: Role[] = [
       "Python",
       "Selenium",
       "BeautifulSoup",
-      "XGBoost"
+      "XGBoost",
+      "Regression",
+      "Pandas"
     ]
   }
 ];
@@ -279,8 +282,6 @@ export const skills: { area: string; items: string[] }[] = [
       "Tool / Function Calling",
       "LangChain",
       "LangGraph",
-      "LlamaIndex",
-      "CrewAI",
     ],
   },
   {
@@ -352,6 +353,7 @@ export const education = [
           "Data Science and Machine Learning",
           "Deep Learning",
           "Natural Language Processing",
+          "Digital Image Processing",
           "Advanced Programming in Python",
         ],
       },
