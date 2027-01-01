@@ -2,7 +2,7 @@ import { profile } from "../data/profile";
 
 // Brand marks from Simple Icons, drawn in the text colour so they suit both themes.
 const mark = (path: string) => (
-  <svg viewBox="0 0 24 24" width={15} height={15} fill="currentColor" aria-hidden="true">
+  <svg viewBox="0 0 24 24" width={18} height={18} fill="currentColor" aria-hidden="true">
     <path d={path} />
   </svg>
 );

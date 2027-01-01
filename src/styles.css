@@ -134,9 +134,10 @@ img.av{object-fit:cover;background:var(--hover)}
 .thread.full{height:100%}
 header .theme{margin-left:auto}
 /* Social icon links: a row under the name in the sidebar footer. */
-.soc{display:flex;gap:8px;margin:8px 0 0 -6px}
-.side .who{padding:14px 16px}
-.soc .ib{width:28px;height:28px;border-radius:6px}
+.soc{display:flex;gap:6px;margin:6px 0 0 -7px}
+.side .who{padding:14px 16px;align-items:flex-start}
+.side .who .av{width:34px;height:34px;margin-top:6px}
+.soc .ib{width:32px;height:32px;border-radius:6px}
 .badge{margin-left:2px}
 h3 .badge{vertical-align:2px}
 .pts{margin:6px 0 10px;padding-left:18px;font-size:15px;list-style:disc}
