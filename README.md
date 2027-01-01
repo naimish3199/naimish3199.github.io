@@ -68,11 +68,11 @@ naimish3199.github.io/
 
 The site is hosted on **GitHub Pages** at https://naimish3199.github.io and deploys automatically.
 
-- Every push to the `new-portfolio-webpage` branch runs `.github/workflows/deploy.yml`, which installs, builds and publishes `dist/`. Progress is under the repo's **Actions** tab.
+- Every push to the `main` branch runs `.github/workflows/deploy.yml`, which installs, builds and publishes `dist/`. Progress is under the repo's **Actions** tab.
 - One-time GitHub settings:
   - **Settings → Pages → Source:** GitHub Actions
-  - **Settings → Environments → github-pages → Deployment branches:** allow `new-portfolio-webpage`
-- To deploy from `main` instead, change `branches:` in the workflow file.
+  - **Settings → Environments → github-pages → Deployment branches:** allow `main`
+- To deploy from a different branch, change `branches:` in the workflow file.
 - Navigation uses URL hashes (`/#projects`), so there's no server-side routing to configure. `vite.config.ts` sets `base: "./"`, so the build also works under a sub-path.
 - The previous site is kept in the `old-site-v1` tag.
 
