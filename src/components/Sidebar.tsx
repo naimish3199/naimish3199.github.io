@@ -2,6 +2,7 @@ import { profile } from "../data/profile";
 import { go, type Route } from "../lib/router";
 import { byId, RECENTS } from "../sections/meta";
 import { MailIcon, NewChatIcon, PanelIcon, PaperIcon, ProjectsIcon } from "./Icons";
+import { SocialLinks } from "./SocialLinks";
 
 interface Props {
   route: Route;
@@ -54,6 +55,7 @@ export function Sidebar({ route, onClose, onNavigate }: Props) {
         <b>
           {profile.name}
           <small>{profile.role}</small>
+          <SocialLinks className="soc" />
         </b>
       </div>
     </aside>

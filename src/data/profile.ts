@@ -15,6 +15,7 @@ export const profile = {
   email: "naimish.s2017@gmail.com",
   linkedin: "https://www.linkedin.com/in/naimishsharma/",
   github: "https://github.com/naimish3199",
+  scholar: "https://scholar.google.com/citations?user=0vi2ptIAAAAJ",
 };
 
 export const about = {

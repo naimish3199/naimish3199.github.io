@@ -93,7 +93,7 @@ code{background:var(--code);padding:1px 6px;border-radius:5px;font:14px/1.5 ui-m
 .ct{display:grid;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:4px 0 14px}
 .ct div{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:12px 16px;border-bottom:1px solid var(--line)}
 .ct div:last-child{border-bottom:0}
-.ct small{width:6.5em;color:var(--mute);font-size:14px}
+.ct small{width:7.5em;white-space:nowrap;color:var(--mute);font-size:14px}
 .ct span{flex:1;overflow-wrap:anywhere}
 .hello{min-height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px 20px;gap:14px}
 .hello .av{width:64px;height:64px;font-size:22px}
@@ -133,6 +133,10 @@ img.av{object-fit:cover;background:var(--hover)}
 .av.big{width:84px;height:84px}
 .thread.full{height:100%}
 header .theme{margin-left:auto}
+/* Social icon links: a row under the name in the sidebar footer. */
+.soc{display:flex;gap:8px;margin:8px 0 0 -6px}
+.side .who{padding:14px 16px}
+.soc .ib{width:28px;height:28px;border-radius:6px}
 .badge{margin-left:2px}
 h3 .badge{vertical-align:2px}
 .pts{margin:6px 0 10px;padding-left:18px;font-size:15px;list-style:disc}

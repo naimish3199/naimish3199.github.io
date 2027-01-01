@@ -88,6 +88,12 @@ const Publications = () => (
           <li>1 journal article, 1 conference paper, 1 workshop paper</li>
           <li>Open "Summary" on any entry for a short version of the abstract</li>
           <li>"Copy BibTeX" copies the official citation</li>
+          <li>
+            Full list and citations on{" "}
+            <a href={profile.scholar} target="_blank" rel="noopener noreferrer">
+              Google Scholar
+            </a>
+          </li>
         </ul>
       </Tool>
     </Blk>
@@ -113,6 +119,13 @@ const Publications = () => (
           </li>
         ))}
       </ul>
+    </Blk>
+    <Blk i={3}>
+      <div className="row">
+        <a className="btn" href={profile.scholar} target="_blank" rel="noopener noreferrer">
+          View on Google Scholar
+        </a>
+      </div>
     </Blk>
   </>
 );
@@ -293,6 +306,14 @@ const Contact = () => (
           <span>
             <a href={profile.github} target="_blank" rel="noopener noreferrer">
               {strip(profile.github)}
+            </a>
+          </span>
+        </div>
+        <div>
+          <small>Google Scholar</small>
+          <span>
+            <a href={profile.scholar} target="_blank" rel="noopener noreferrer">
+              Naimish Sharma
             </a>
           </span>
         </div>
